@@ -82,7 +82,7 @@ public:
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=louisahmar02&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=louisahmar02&show_icons=true&theme=tokyonight&hide_border=true" />
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=louisahmar02&layout=compact&theme=tokyonight&hide_border=true" />
 
 <br/>
@@ -91,7 +91,7 @@ public:
 
 <br/><br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=louisahmar02&theme=tokyo-night&hide_border=true&area=true" width="100%" />
+
 
 </div>
 
